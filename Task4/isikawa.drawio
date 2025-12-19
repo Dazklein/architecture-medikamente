@@ -1,0 +1,121 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/29.0.3 Chrome/140.0.7339.249 Electron/38.7.0 Safari/537.36" version="29.0.3">
+  <diagram name="Страница-1" id="tWN1FMeGURM2dabPKnzI">
+    <mxGraphModel dx="3235" dy="1201" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-1" value="" style="endArrow=block;html=1;rounded=0;strokeWidth=6;endFill=1;" edge="1" parent="1" source="2e-PbHknNHZCiMh1iuDx-14">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="150" y="380" as="sourcePoint" />
+            <mxPoint x="1110" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-2" value="Инфраструктура" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="320" y="100" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-3" value="Программное обеспечение" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="640" y="100" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-4" value="Интеграция" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="150" y="630" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-5" value="Персонал" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="470" y="620" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-6" value="" style="endArrow=classic;html=1;rounded=0;strokeWidth=5;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="770" y="640" as="sourcePoint" />
+            <mxPoint x="1010" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-7" value="Процессы" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=16;" vertex="1" parent="1">
+          <mxGeometry x="800" y="620" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-8" value="" style="endArrow=classic;html=1;rounded=0;strokeWidth=5;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="440" y="640" as="sourcePoint" />
+            <mxPoint x="680" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-9" value="" style="endArrow=classic;html=1;rounded=0;strokeWidth=5;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="120" y="640" as="sourcePoint" />
+            <mxPoint x="360" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-10" value="" style="endArrow=classic;html=1;rounded=0;strokeWidth=5;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="280" y="120" as="sourcePoint" />
+            <mxPoint x="520" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-11" value="" style="endArrow=classic;html=1;rounded=0;strokeWidth=5;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="600" y="120" as="sourcePoint" />
+            <mxPoint x="840" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-16" value="Необходимо шифрование данных при интеграции с апи лаборатории" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="50" y="440" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-17" value="Персонал может просматривать ПД без ограничений и взаимодействовать с ними" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="270" y="510" width="280" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-18" value="Классификация чувствительных данных" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="690" y="444" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-19" value="Время жизни чувствительных данных" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="730" y="400" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-20" value="Возможность пользователя запросить удаление собственных ПД" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="645" y="500" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-21" value="Отсутствие CI/CD для упрощения сопровождения ПО" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="600" y="310" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-23" value="Отсутствие оркестратора для управления публикациями" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="560" y="260" width="180" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-26" value="Отсутствие методов отказоустойчивости при интеграции" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="10" y="500" width="220" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-27" value="" style="endArrow=none;html=1;rounded=0;strokeWidth=6;endFill=0;" edge="1" parent="1" target="2e-PbHknNHZCiMh1iuDx-14">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="150" y="380" as="sourcePoint" />
+            <mxPoint x="1110" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-14" value="" style="triangle;whiteSpace=wrap;html=1;labelBackgroundColor=#000000;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="280" width="120" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-28" value="" style="shape=xor;whiteSpace=wrap;html=1;fillColor=#000000;" vertex="1" parent="1">
+          <mxGeometry x="90" y="340" width="60" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-29" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Что можно предпринять&lt;/h1&gt;&lt;p&gt;1. При интеграции с внешними сервисами, чтобы пользователь смог получить только свои данные, нужно отправлять интегрируемому сервису информацию о пользователе. Однако это может быть небезопасно. Здесь следует использовать TLS/SSL и дополнительно шифровать такие данные, чтобы пользователь не мог отправить запрос подменив данные. Например можно выполнить интеграцию, шифруя идентификационные и другие чувствительные данные, с помощью ключа RSA. Так же необходимо обеспечить отказоустойчивость интеграции, путем введения методов Pooling и Timeout.&lt;/p&gt;&lt;p&gt;2. Для персонала могут быть неправильно ограничены области данных, которыми они могут пользоваться. Это увеличит риск повреждения данных. Для этого необходимо провести аудит системы и выделить определенные роли для должностей всех сотрудников, а так же аттрибуты, по которым будут выдаваться доступы сотрудникам. При миграции, будет ставиться IAM и SSO Keycloak, через него нужно сделать ролевой и атрибутивный доступ к ресурсам.&lt;br&gt;Так же есть риск того, что пользователи будут сопротивляться введением новых практик и решений в компании. Для решения этой проблемы необходимо регулярно проводить обучающие сессии.&lt;/p&gt;&lt;p&gt;3. При построении процессов важно шифровать трафик при передаче чувствительных и конфиденциальных данных. Следует построить озеро данных в облаке - это позволит быстро и без лишних трат использовать хранилище, а так же внедить классифицирование данных с помощью AI технологий. Так же важно минифицировать доступ и передачу данных вне сети компании, для этого нужно определить, какие данные можно отдавать в веб портал пациенту, моб приложение и при интеграции с внешними сервисами, предварительно классифицировав эти данные. Остальную информацию необходимо закрыть внутри сети компании. Так же необходимо обеспечить TTL для чувствительной информации, которая хранится в базах данных или в документах и не используется.&lt;br&gt;&lt;/p&gt;&lt;p&gt;4. Для развертывания и поддержки инфраструктуры у компании могут возникнуть проблемы с ресурсами для поддержки работоспособности сервисов. Так же если компания хочет масштабироваться, необходимо заранее озаботиться этой проблемой. Для этого можно использовать ресурсы облака. Это позволит в момент открытия новых мед клиник безболезненно масштабировать инфраструктуру. Так же необходимо использовать оркестратор Kubernetes, чтобы упростить развертывание, поддержку и масштабируемость инфраструктуры и новых сервисов.&lt;/p&gt;&lt;p&gt;5. При создании и сопровождении ПО могут возникнуть проблемы со сложностью быстрой публикации или с выявлением какого-либо узкого места, которое создает ошибки. Так же бизнесу важно проверять свои релизы на работу с чувствительными данными. Для решения этой проблемы, необходимо выстроить пайплайны CI/CD, так же нужно иметь доступ быстро менять конфигурацию приложения. Для таких целей можно использовать пайплайны Jenkins или Gitlab. Так же для выявления узких мест рекомендуется подключить сервисы к системам распределенных метрик, трейсов и логов (Prometheus, Zipkin, ElasticSearch/Kibana, Grafana). Эти системы можно использовать для мониторинга и аудита действий пользователей и пресекать нежелательную активность. Плюсом, при написании ПО, необходимо соблюдать практики работы с данными, а именно использовать TLS/SSL способ передачи данных, шифровать их при передаче третьим лицам. Так же для обеспечения отказоустойчивости, необходимо использовать такие методы как Timeout, Long/Short Pooling.&lt;/p&gt;" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="40" width="550" height="730" as="geometry" />
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-30" value="Проблемы с доступами пользователя, подменами запрашиваемых данных пользователя" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="-50" y="560" width="220" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-31" value="Сопротивление изменениям процессов в компании" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="380" y="460" width="200" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-32" value="Недостаток опыта или знаний работы с новыми технологиями и внутренними решениями" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="355" y="414" width="290" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-33" value="Дыры в безопасности и отсутствие защиты или шифрования трафика" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="600" y="560" width="230" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-34" value="Отстутствие мощностей для развертывания и масштабирования сервисов" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="140" y="250" width="250" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-35" value="Проблема в обеспечении отказоустойчивости сервисов" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="245" y="310" width="210" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="2e-PbHknNHZCiMh1iuDx-36" value="Проблема в обеспечении отказоустойчивости сервисов" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="470" y="210" width="210" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
